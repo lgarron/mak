@@ -1,3 +1,6 @@
+.PHONY: check
+check: lint test build
+
 .PHONY: build
 build:
 	cargo build --release
